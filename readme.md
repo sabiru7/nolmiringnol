@@ -20,10 +20,10 @@
 ## 🧬 WHO AM I?
 
 ```yaml
-name: "YOUR NAME"
-role: "Developer / Designer / Creator"
+name: "Sabil Eka"
+role: "Developer / Creator"
 location: "Indonesia 🇮🇩"
-status: "Building something interesting..."
+status: "TESTING"
 mindset: "Curiosity > Comfort"
 ```
 
