@@ -9,7 +9,7 @@
 ╚═╝  ╚═╝ ╚══════╝  ╚═══╝
 ```
 
-> `SYSTEM STATUS: ONLINE`
+> `SYSTEM STATUS: TESTING`
 >
 > `CREATIVE MODE: ██████████ 100%`
 >
